@@ -125,10 +125,10 @@ Clone o repositório:
 
 Execute a aplicação:
 ```bash
-dotnet run
+  dotnet run
 ```
 
 Acesse o Swagger:
 ```
-    https://localhost:5000/swagger
+https://localhost:5000/swagger
 ```
